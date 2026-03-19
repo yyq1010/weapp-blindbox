@@ -1,0 +1,37 @@
+<!-- 盲盒九宫格页面 -->
+<view class="container">
+  <!-- 标题+昵称组合栏 -->
+  <view class="title-bar">
+      <view class="page-title">盲盒营地</view>
+      <!-- 右侧昵称展示 -->
+      <view class="user-name">
+        {{userName || '小盲仔'}}
+      </view>
+    </view>
+
+  <!-- 九宫格容器 -->
+  <view class="grid-container">
+    <!-- 循环渲染9个盲盒格子 -->
+    <view 
+      class="grid-item" 
+      wx:for="{{9}}" 
+      wx:key="index"
+      bindtap="onBoxClick"
+      data-index="{{index}}"
+    >
+      <!-- 盲盒图标（使用微信官方图标库，你可替换为自定义图片） 
+      <icon class="box-icon" type="gift" size="60" color="#ff6699"></icon> -->
+       <!-- 替换为自定义盲盒图片 -->
+       <image 
+        class="box-img" 
+        src="/images/blindbox/blindbox.png"   
+        mode="aspectFit"             
+      ></image>
+      <!-- 盲盒编号 -->
+      <view class="box-num">盲盒{{index + 1}}</view>
+    </view>
+  </view>
+
+  <!-- 点击提示 -->
+  <view class="tip-text">点击盲盒开启惊喜～</view>
+</view>

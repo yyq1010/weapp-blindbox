@@ -1,0 +1,15 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/blindbox/blindbox"
+  ],
+  "window": {
+    "navigationBarTitleText": "我的第一个小程序",
+    "navigationBarBackgroundColor": "#0088ff",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#f5f5f5"
+  },
+  "sitemapLocation": "sitemap.json",
+  "style": "v2",
+  "lazyCodeLoading": "requiredComponents"
+}

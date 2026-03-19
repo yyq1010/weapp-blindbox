@@ -1,0 +1,9 @@
+<!-- 首页页面结构 -->
+<view class="container">
+  <view class="welcome text-center">
+    <text class="name">👋 你好，{{userName}}</text>
+    <text class="title">{{welcomeText}}</text>
+  </view>
+
+  <button class="btn" bindtap="onClickBtn">点击进入</button>
+</view>
